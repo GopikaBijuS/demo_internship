@@ -8,4 +8,6 @@ try:
         text = file.read()
 except FileNotFoundError:
     print("File not found")
-print("hi hello")
+
+print("hi hello both")
+
